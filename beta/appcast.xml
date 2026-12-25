@@ -1,9 +1,24 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>WorktreeSpace</title>
         <sparkle:bundleIdentifier>com.uriphium.WorktreeSpace</sparkle:bundleIdentifier>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Fri, 25 Dec 2026 17:44:37 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- If you enter only part of a license key, the app now says so, and what a whole key looks like.
+]]></description>
+            <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace-1.0.1-5.zip" length="4223040" type="application/octet-stream" sparkle:edSignature="9pqfJ41nls59wnnNEKA+PsI4POGM9/ZOav3SADg3VlB1ji8yqc91OhHzUYGJegPBzNYwq0qHPW+CpykGWEXDCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace5-4.delta" sparkle:deltaFrom="4" length="151178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZIVfAEL9eaNbCNmUnXsr01wabq+Jdy1DWBv4iV+0iXTfedcSQHIHTU/SzZuEsFa3M4nBTguelS3BMYJApi35BA=="/>
+            </sparkle:deltas>
+        </item>
         <item>
             <title>1.0.1</title>
             <pubDate>Fri, 25 Dec 2026 17:01:49 +0100</pubDate>
@@ -12,10 +27,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[- Nothing new to see. This version checks that updates arrive as they should.
 ]]></description>
-            <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace-1.0.1-4.zip" length="4219736" type="application/octet-stream" sparkle:edSignature="LjhHDbjNVWTHJtHuk1kCNd8XfKuGjz4VdyR5B+0/r5Yvju8AUplgAJRMQxnpSfnV7pWiSvJFtbXPnMERw+ZuBQ=="></enclosure>
+            <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace-1.0.1-4.zip" length="4219736" type="application/octet-stream" sparkle:edSignature="LjhHDbjNVWTHJtHuk1kCNd8XfKuGjz4VdyR5B+0/r5Yvju8AUplgAJRMQxnpSfnV7pWiSvJFtbXPnMERw+ZuBQ=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: ViUvM9iepgYEs6bh3PRLfy4otXbvENRvCyenuFcDcS56ZE6aH0WyOMRJf7PZm75uCQ1F6LcKe2R7vsXWFsZGCA==
-length: 1292
+</rss>
+<!-- sparkle-signatures:
+edSignature: tkenVigE4R4RsQfnpAWZIcFbc1XJCJ6zo/S5PeG3T4SGZAX57+aNZbE7HjcvGp3cBpKbkb5qhzW6eqOC/nqbCA==
+length: 2520
 -->

@@ -1,0 +1,1 @@
+- If you enter only part of a license key, the app now says so, and what a whole key looks like.
