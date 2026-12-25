@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>WorktreeSpace</title>
+        <sparkle:bundleIdentifier>com.uriphium.WorktreeSpace</sparkle:bundleIdentifier>
+        <item>
+            <title>1.0</title>
+            <pubDate>Fri, 25 Dec 2026 16:27:59 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- The first release. Scan for free, and delete what you no longer need with a license.
+]]></description>
+            <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/WorktreeSpace-1.0.zip" length="4219719" type="application/octet-stream" sparkle:edSignature="DBZ/CcI97geg5S19I2zI3reUK7vounITD+ZDdHHTSOVCejpuXJGSrLSVlVkVIhDev/4VRQM4o1zLsrEYb6uFDw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: BK5R4JKKuXFIG0ePN+gF6Oyph9gDX3I3QbjK2jIDPuINqYx1MONIV2FRZjdvEukwgEmajknYkDeJbw/y0W+mDg==
+length: 1288
+-->

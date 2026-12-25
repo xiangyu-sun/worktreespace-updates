@@ -1,0 +1,1 @@
+- The first release. Scan for free, and delete what you no longer need with a license.
