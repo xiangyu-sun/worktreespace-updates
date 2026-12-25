@@ -8,6 +8,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.uriphium.WorktreeSpace</sparkle:bundleIdentifier>
         <item>
             <title>1.0.1</title>
+            <pubDate>Fri, 25 Dec 2026 20:33:43 +0100</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Safer cleaning: a worktree now needs your review when it holds files that Git ignores and no tool makes again, such as keys or databases, or when it was used in the last 3 days. So fewer worktrees are ready than before.
+- Cleaning Xcode's build data now leaves anything that Xcode didn't make, such as a release archive in the same folder.
+- Setting up takes one click: the app ticks the folders where it found repositories, and you click Start Scan.
+- If you enter only part of a license key, the app now says so, and what a whole key looks like.
+]]></description>
+            <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace-1.0.1-6.zip" length="4299572" type="application/octet-stream" sparkle:edSignature="wwKteLZIntmqGavVcwP2cDzZFF0bPf5/iiz2kUBp1/71HOG5AwPZnaUv6nZO8CWiofg324zDkAoMR8JjFFzqDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace6-5.delta" sparkle:deltaFrom="5" length="343858" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Z7sI1WWWJ+TWz177/YKzxeFo28bl2H4lxGVr1BfOc8SnzmNi8W/AZNCbYVKkrb/v2RA3awX4/R1nTO6z2eIKCw=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace6-4.delta" sparkle:deltaFrom="4" length="346130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NdaufrQwx9MeB7NQANcijM8Y5fZr3iWRH5oFdwFFl9Pf++rqCZG00Le5/FnKkJCjVvklYJP5VldEnlN+QYx7Cg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.1</title>
             <pubDate>Fri, 25 Dec 2026 17:44:37 +0100</pubDate>
             <sparkle:version>5</sparkle:version>
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
@@ -32,6 +49,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: tkenVigE4R4RsQfnpAWZIcFbc1XJCJ6zo/S5PeG3T4SGZAX57+aNZbE7HjcvGp3cBpKbkb5qhzW6eqOC/nqbCA==
-length: 2520
+edSignature: tQuA7IL0w7QhImPsLyLpm0KzsvujghKi7dic1nYXKTqAVS1LDO1+daImFQ+kE3UcjBPRyESzctO7+EwYJlBvDA==
+length: 4608
 -->
