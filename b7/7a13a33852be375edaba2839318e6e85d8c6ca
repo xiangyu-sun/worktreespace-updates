@@ -1,0 +1,21 @@
+beta/WorktreeSpace-1.0.1-5.md
+  s_9c298fd7f55f98::t_4b53a362e57b8d 1
+beta/appcast.xml
+  s_9c298fd7f55f98::t_5e8b273e626b91 1-2,4-5,9-21,30,33-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b77a13a33852be375edaba2839318e6e85d8c6ca",
+  "prompts": {},
+  "sessions": {
+    "s_9c298fd7f55f98": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b0c3ad4-6858-4ca3-b892-64503a359ef4",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Xiangyu  Sun <1487212+xiangyu-sun@users.noreply.github.com>"
+    }
+  }
+}
