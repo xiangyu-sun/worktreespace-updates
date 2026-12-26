@@ -8,6 +8,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.uriphium.WorktreeSpace</sparkle:bundleIdentifier>
         <item>
             <title>1.0.1</title>
+            <pubDate>Sat, 26 Dec 2026 09:46:06 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Safer cleaning: a worktree now needs your review when it holds files that Git ignores and no tool makes again, such as keys or databases, or when it was used in the last 3 days. So fewer worktrees are ready than before.
+- Cleaning Xcode's build data now leaves anything that Xcode didn't make, such as a release archive in the same folder.
+- If there is a new reason to look at an item that you selected, like a key that is in it now, the app unselects it. If the app only finds the reason just before deleting, it keeps the item and shows you why. Agents have to ask you again too.
+- The reason names every key in a worktree, not only the first one. Point at it to read all of it.
+- Setting up takes one click: the app ticks the folders where it found repositories, and you click Start Scan.
+- If you enter only part of a license key, the app now says so, and what a whole key looks like.
+]]></description>
+            <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace-1.0.1-8.zip" length="4359528" type="application/octet-stream" sparkle:edSignature="NUD4kGjLJM37ym8qpggh2zejkCWekCAD2cBYCYEGdrQ+sEpvwiRtSPQB/X703ZLz46aEmmJdSAaMQhgVxMkEBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace8-7.delta" sparkle:deltaFrom="7" length="308626" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/FQiLX166A1YcCdBi/oC19rnmSYMZsyhoiGYKURNFI0cV3tvvneaLEjkjuv0eOXYcVM7+QL7JLctyfOlj2nbAA=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace8-6.delta" sparkle:deltaFrom="6" length="334550" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="t5fEc6IeuDiNlflat5u17J9HRQZ7wOkJzHu9v6nS3CURJqQdmtGYuGcADb/V7emJNBzU9AZjFE3olPGeIbAIAA=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace8-5.delta" sparkle:deltaFrom="5" length="428262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+rf97noFKDYvw3ctzELIZ+U1lGybrWifyRnF9Ud/t2zQC5erR7O7QAsGLbIvCyehehGxEJfRfYSKB/IPlqANDw=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace8-4.delta" sparkle:deltaFrom="4" length="434350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mYYnjOgu+oY6sf0soM1ZnXS22savCVGY7zGCG0Nh+dhPrnqdRmGmMQpOHrEeuf5blh/jn8pG1q5hu8TgkVb9BQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.1</title>
             <pubDate>Fri, 25 Dec 2026 23:43:54 +0100</pubDate>
             <sparkle:version>7</sparkle:version>
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
@@ -58,6 +79,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: /kCrS+QzTjzHbQRwfSY6Veyy4MexUz1EkH8cerfpgRc6cBa0PXaaBPQBmjEDljXvr0HemRJbCOvtROAdspmRCw==
-length: 6545
+edSignature: 2iihze1+VtF4J/dXj2Y3+gAo8tH5XbZId5EYTKZlJIWXQO2izM88fP5+bbMohmkaQ5+lUSyts7/aZlhuyM6aAw==
+length: 9773
 -->
