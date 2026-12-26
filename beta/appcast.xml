@@ -8,6 +8,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.uriphium.WorktreeSpace</sparkle:bundleIdentifier>
         <item>
             <title>1.0.1</title>
+            <pubDate>Sat, 26 Dec 2026 10:01:14 +0100</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Safer cleaning: a worktree now needs your review when it holds files that Git ignores and no tool makes again, such as keys or databases, or when it was used in the last 3 days. So fewer worktrees are ready than before.
+- Cleaning Xcode's build data now leaves anything that Xcode didn't make, such as a release archive in the same folder.
+- If there is a new reason to look at an item that you selected, like a key that is in it now, the app unselects it. If the app only finds the reason just before deleting, it keeps the item and shows you why. Agents have to ask you again too.
+- The reason names every key in a worktree, not only the first one, and every file whose changes Git was told to hide. For build data it names every release archive. Point at it to read all of it.
+- Setting up takes one click: the app ticks the folders where it found repositories, and you click Start Scan.
+- If you enter only part of a license key, the app now says so, and what a whole key looks like.
+]]></description>
+            <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace-1.0.1-9.zip" length="4363874" type="application/octet-stream" sparkle:edSignature="dz6CjY2GAI3enqokHm0jzpa4ujzSMIsGS3g9Nuge2WBkF0SGMHuXxiTFrBtJxyB9GkBp3aiTTzekYZ78XEnUBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace9-8.delta" sparkle:deltaFrom="8" length="179470" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kH3iYEMkb0bt/gvItqlSbr6MFnEIGarw7wkOpt5N1m4lhugYx9eqPNJ473eYWjuKnmWXhWnDwlb8o2CchCB5DQ=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace9-7.delta" sparkle:deltaFrom="7" length="317734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6HnwhorDsLT83rn2UI0s4IErCEJEdeK+HKKBxNDIEYo+C1KKvAF1PW2kxY7qETHL4TbNIWVto8mD7JA3C2vOCg=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace9-6.delta" sparkle:deltaFrom="6" length="343690" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="r/lFwsujF80oHE4YkCqrxZ2V4PKP5MQDB0mn9f2nDXn0enQTZTCpm77xVSvEVMMbt0nl+eOWozXzcJzc6kMVBA=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace9-5.delta" sparkle:deltaFrom="5" length="432910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4QVEaKbQ2HK6BVJHorQUHqn5mdhNFc86K4RSmqIGrHU7Jq0fbU+lWpAGEdA/oFLv7JfrDQEpAYiKQpksFnjEAA=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace9-4.delta" sparkle:deltaFrom="4" length="439382" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CN/4n9PBsjWa0Oxki3A6niqMzcepUPvH1paTr1SK4fmWw89VZgIbyk7Xv98rcYXqC3vJBkUWxplucboG9/pGAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.1</title>
             <pubDate>Sat, 26 Dec 2026 09:46:06 +0100</pubDate>
             <sparkle:version>8</sparkle:version>
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
@@ -79,6 +101,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 2iihze1+VtF4J/dXj2Y3+gAo8tH5XbZId5EYTKZlJIWXQO2izM88fP5+bbMohmkaQ5+lUSyts7/aZlhuyM6aAw==
-length: 9773
+edSignature: DT7VJz3pQJnAgkLg+JaDYFnDsFiXw3nbN9+gjdymHkYL7dQM5Yh0C1Z0W6WeW1n4u428g2OiyxYBiBP3rQJXDQ==
+length: 13498
 -->
