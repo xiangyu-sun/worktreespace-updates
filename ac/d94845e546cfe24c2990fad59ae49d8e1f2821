@@ -1,0 +1,16 @@
+beta/WorktreeSpace-1.0.1-9.md
+  h_65acda3e321b42 1-6
+beta/appcast.xml
+  h_65acda3e321b42 9-30,104-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "acd94845e546cfe24c2990fad59ae49d8e1f2821",
+  "prompts": {},
+  "humans": {
+    "h_65acda3e321b42": {
+      "author": "Xiangyu  Sun <1487212+xiangyu-sun@users.noreply.github.com>"
+    }
+  }
+}
