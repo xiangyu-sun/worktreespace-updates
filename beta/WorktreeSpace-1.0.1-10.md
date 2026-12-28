@@ -1,0 +1,7 @@
+- Safer cleaning: a worktree now needs your review when it holds files that Git ignores and no tool makes again, such as keys or databases, or when it was used in the last 3 days. So fewer worktrees are ready than before.
+- Cleaning Xcode's build data now leaves anything that Xcode didn't make, such as a release archive in the same folder.
+- Build data with files that Git tracks is always kept. Before, it could be deleted if you had chosen the repository itself, or a folder in it, as the folder to scan.
+- If there is a new reason to look at an item that you selected, like a key that is in it now, the app unselects it. If the app only finds the reason just before deleting, it keeps the item and shows you why. Agents have to ask you again too.
+- The reason names every key in a worktree, not only the first one, and every file whose changes Git was told to hide. For build data it names every release archive. Point at it to read all of it.
+- Setting up takes one click: the app ticks the folders where it found repositories, and you click Start Scan.
+- If you enter only part of a license key, the app now says so, and what a whole key looks like.

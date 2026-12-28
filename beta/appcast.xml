@@ -8,6 +8,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.uriphium.WorktreeSpace</sparkle:bundleIdentifier>
         <item>
             <title>1.0.1</title>
+            <pubDate>Mon, 28 Dec 2026 23:45:13 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Safer cleaning: a worktree now needs your review when it holds files that Git ignores and no tool makes again, such as keys or databases, or when it was used in the last 3 days. So fewer worktrees are ready than before.
+- Cleaning Xcode's build data now leaves anything that Xcode didn't make, such as a release archive in the same folder.
+- Build data with files that Git tracks is always kept. Before, it could be deleted if you had chosen the repository itself, or a folder in it, as the folder to scan.
+- If there is a new reason to look at an item that you selected, like a key that is in it now, the app unselects it. If the app only finds the reason just before deleting, it keeps the item and shows you why. Agents have to ask you again too.
+- The reason names every key in a worktree, not only the first one, and every file whose changes Git was told to hide. For build data it names every release archive. Point at it to read all of it.
+- Setting up takes one click: the app ticks the folders where it found repositories, and you click Start Scan.
+- If you enter only part of a license key, the app now says so, and what a whole key looks like.
+]]></description>
+            <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace-1.0.1-10.zip" length="4364996" type="application/octet-stream" sparkle:edSignature="Txnu6bJMqIzTsVwn7lq7DDc8+1wLtEIE3QFglTf2oCh5Xj3HsvlpoWadGLSoj3leaXXXVJN/DjgiKvDcFvY+DA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace10-9.delta" sparkle:deltaFrom="9" length="123702" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b5kUZV3EtncZkm6UOF8PGi/bM65qYFchwQQ086qUBfLWdK8NX1NxP0ySvYzj74iVVLhkv2AeFjXCGsFovs2UCg=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace10-8.delta" sparkle:deltaFrom="8" length="185606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v9FKL7tIupLy4eu+LRMnS5nvBROlxy/Kl/4A73LsrBzzHx6pjZ7gOgvlCy7TzO4t8JJYeQXl4UY2rWLJkXKIAw=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace10-7.delta" sparkle:deltaFrom="7" length="321514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AuLtDPF76tZ2O9i03Na495iejnHXt9rlNxPvh37gm5enxpiP102o3Bzm8DMhSswQB9R0aBoPea5g5VxjVm9WDA=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace10-6.delta" sparkle:deltaFrom="6" length="345930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Fccl+T+TJiplnpIbcaLzKUo3DSi6Hlcisye5zBXl6l2FdNuWActah6VQbhlbGdkmdKJVPPlaWNiFSNgr7ZrjAg=="/>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/beta/WorktreeSpace10-5.delta" sparkle:deltaFrom="5" length="433370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FLFpVNDg7/SjpJ5WNGiYYZJkaRrTp748+jD/yp/6z/I8q3rRuDcpSLm9HYDLO3OFivK0ZilKfsy+JciW+3e/DA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.1</title>
             <pubDate>Sat, 26 Dec 2026 10:01:14 +0100</pubDate>
             <sparkle:version>9</sparkle:version>
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
@@ -101,6 +124,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: DT7VJz3pQJnAgkLg+JaDYFnDsFiXw3nbN9+gjdymHkYL7dQM5Yh0C1Z0W6WeW1n4u428g2OiyxYBiBP3rQJXDQ==
-length: 13498
+edSignature: vkNL6L0lTthad5NqKgKrSGkpcL+liWDG6oYyQavGhhSB7JCPBtmnEPZOnf6CM/BaABEA3ZRWydir+dixi5NMDg==
+length: 17397
 -->
