@@ -1,9 +1,30 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>WorktreeSpace</title>
         <sparkle:bundleIdentifier>com.uriphium.WorktreeSpace</sparkle:bundleIdentifier>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Tue, 29 Dec 2026 11:13:30 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Safer cleaning: a worktree now needs your review when it holds files that Git ignores and no tool makes again, such as keys or databases, or when it was used in the last 3 days. So fewer worktrees are ready than before.
+- Cleaning Xcode's build data now leaves anything that Xcode didn't make, such as a release archive in the same folder.
+- Build data with files that Git tracks is always kept. Before, it could be deleted if you had chosen the repository itself, or a folder in it, as the folder to scan.
+- If there is a new reason to look at an item that you selected, like a key that is in it now, the app unselects it. If the app only finds the reason just before deleting, it keeps the item and shows you why. Agents have to ask you again too.
+- The reason names every key in a worktree, not only the first one, and every file whose changes Git was told to hide. For build data it names every release archive. Point at it to read all of it.
+- Setting up takes one click: the app ticks the folders where it found repositories, and you click Start Scan.
+- If you enter only part of a license key, the app now says so, and what a whole key looks like.
+]]></description>
+            <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/WorktreeSpace-1.0.1.zip" length="4364996" type="application/octet-stream" sparkle:edSignature="Txnu6bJMqIzTsVwn7lq7DDc8+1wLtEIE3QFglTf2oCh5Xj3HsvlpoWadGLSoj3leaXXXVJN/DjgiKvDcFvY+DA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/WorktreeSpace10-3.delta" sparkle:deltaFrom="3" length="440974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6Ub/8kSx+HAMP836cyojxeYaZ2wsVIpBTuvqHfhvvWeD+7gUFhtStXzn9DKr1uB6cnbeZ6z8Ds7kL+qMojKxDQ=="/>
+            </sparkle:deltas>
+        </item>
         <item>
             <title>1.0</title>
             <pubDate>Fri, 25 Dec 2026 16:27:59 +0100</pubDate>
@@ -12,10 +33,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[- The first release. Scan for free, and delete what you no longer need with a license.
 ]]></description>
-            <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/WorktreeSpace-1.0.zip" length="4219719" type="application/octet-stream" sparkle:edSignature="DBZ/CcI97geg5S19I2zI3reUK7vounITD+ZDdHHTSOVCejpuXJGSrLSVlVkVIhDev/4VRQM4o1zLsrEYb6uFDw=="></enclosure>
+            <enclosure url="https://xiangyu-sun.github.io/worktreespace-updates/WorktreeSpace-1.0.zip" length="4219719" type="application/octet-stream" sparkle:edSignature="DBZ/CcI97geg5S19I2zI3reUK7vounITD+ZDdHHTSOVCejpuXJGSrLSVlVkVIhDev/4VRQM4o1zLsrEYb6uFDw=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: BK5R4JKKuXFIG0ePN+gF6Oyph9gDX3I3QbjK2jIDPuINqYx1MONIV2FRZjdvEukwgEmajknYkDeJbw/y0W+mDg==
-length: 1288
+</rss>
+<!-- sparkle-signatures:
+edSignature: aKw8SJ2gYPrQwmV3aLhVWEZNGlY/9xpzQxSP6xSEI82xDyw8Yq5VCmPo4NS++0cOYqou9sZDM9jBJsUxgjs7AQ==
+length: 3566
 -->
